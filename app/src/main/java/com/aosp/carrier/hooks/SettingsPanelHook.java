@@ -27,7 +27,7 @@ import com.aosp.carrier.Sys;
  */
 public final class SettingsPanelHook {
 
-    /** 「设置 - 显示」对应的 Fragment（PixelOS 14 / Android 14 实测） */
+    /** 「设置 - 显示」对应的 Fragment（Pixel Experience Plus 13 / Android 13 实测） */
     private static final String PAGE = "com.android.settings.DisplaySettings";
     private static final String CATEGORY_KEY = "carrier_opt_category";
     private static final int ORDER_BASE = 10000;
