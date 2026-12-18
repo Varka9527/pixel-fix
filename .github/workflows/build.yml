@@ -5,6 +5,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -30,3 +33,18 @@ jobs:
         with:
           name: pixel-fix
           path: app/build/outputs/apk/release/app-release.apk
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0
+          name: 类原生修复 1.0
+          body: |
+            「类原生图标修复」并入「类原生运营商信息优化」后的首个合并版本（PixelOS 14 / Redmi K30 Pro Zoom 实测）。
+
+            通知图标：图标兜底修复、一律使用应用图标、图标形状跟随系统、隐藏状态栏通知图标。
+            运营商信息：LTE 显示 4G、运营商中文化、锁屏双卡竖线、修改分隔符、数据网络图标优化、图标管理。
+
+            安装：LSPosed 启用模块，作用域勾选 com.android.systemui 和 com.android.settings；开关在 设置 → 显示 页面最底部。
+          files: app/build/outputs/apk/release/app-release.apk
+          fail_on_unmatched_files: true
