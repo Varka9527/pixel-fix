@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自适应图标前景：系统遮罩圆环 + 白色铃铛 + 新通知小红点。
+     画在 108 的坐标系里，主体落在中心 66 的安全区内，被任何形状遮罩裁掉都不会切到主体 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="0.84" android:scaleY="0.84" android:pivotX="54" android:pivotY="54">
+
+    <!-- 外圈：系统图标遮罩的形状 -->
+    <path
+        android:strokeColor="#FF3DD6C0"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,27.5 A26.5,26.5 0 1 1 53.99,27.5 Z" />
+
+    <!-- 铃铛：提钮、铃身、铃舌 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,31.7 A2.7,2.7 0 1 1 53.99,31.7 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,37 C48.6,37 44.6,41.4 44.6,46.9 V56.2 L41.6,61.5 C41.1,62.4 41.7,63.5 42.8,63.5 H65.2 C66.3,63.5 66.9,62.4 66.4,61.5 L63.4,56.2 V46.9 C63.4,41.4 59.4,37 54,37 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M50.4,63.4 C50.4,65.9 52,67.9 54,67.9 C56,67.9 57.6,65.9 57.6,63.4 Z" />
+
+    <!-- 新通知红点 -->
+    <path
+        android:fillColor="#FFFF4D6D"
+        android:pathData="M67.8,33 A4.4,4.4 0 1 1 67.79,33 Z" />
+
+
+    </group>
+</vector>
