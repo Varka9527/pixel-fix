@@ -1,13 +1,13 @@
 # 类原生修复（pixel-fix）
 
-给类原生系统（PixelOS / PixelExperience 等）用的**无界面** LSPosed 模块，由原来的「类原生图标修复」和「类原生运营商信息优化」合二为一：
+给类原生系统（Pixel Experience 等）用的**无界面** LSPosed 模块，由原来的「类原生图标修复」和「类原生运营商信息优化」合二为一：
 
 - **通知图标修复**：状态栏 / 悬浮通知的小图标不再变成空心白方块，可统一换成应用图标并跟随系统图标形状，还可只隐藏状态栏那一排通知图标
 - **运营商信息优化**：运营商名汉化、LTE 显示 4G、锁屏双卡用细竖线、去掉信号感叹号
 
 没有桌面图标，也没有模块自己的设置页——所有开关都嵌在 **设置 → 显示** 页最底部，改完点一次「重启系统界面」统一生效。
 
-当前版本：**1.0**（versionCode 31）· 实测环境 PixelOS 14（Redmi K30 Pro Zoom / lmi）· 支持 Android 12+（API 31+）
+当前版本：**1.0**（versionCode 31）· 实测环境 Pixel Experience Plus 13（Android 13，Redmi K30 Pro Zoom / lmi）· 支持 Android 12+（API 31+）
 
 ---
 
@@ -60,7 +60,7 @@ adb logcat | grep -E "CARRIER-OPT"
 
 ## 已知限制
 
-- 只在 PixelOS 14 上完整验证过，换别的类原生 ROM 要看注入点是否同名：面板挂在 `com.android.settings.DisplaySettings`。
+- 只在 Pixel Experience Plus 13（Android 13）上完整验证过，换别的类原生 ROM 要看注入点是否同名：面板挂在 `com.android.settings.DisplaySettings`。
 - 「图标管理」落的是原生「系统界面调节工具」首页，不是直接落状态栏开关页。
 - 运营商汉化会替换 `ServiceState` 读到的英文名，个别按英文名判断的三方 App 可能受影响（可单独关掉）。
 - 通知图标替换依赖 `StatusBarIconView` 的内部方法名，其他 ROM 版本若改名需对应调整。
